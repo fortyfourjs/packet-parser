@@ -9,3 +9,4 @@ struct Packet{
     bool valid{false};
 };
 Packet Parser(const std::string&);
+Packet ParseFramed(const std::string&);

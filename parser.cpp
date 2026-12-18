@@ -34,3 +34,20 @@ Packet Parser(const std::string& s){
     return result;
 
 }
+
+Packet ParseFrame(const std::string& s){
+    Packet result;
+    if(s.size() < 2){
+        result.valid = false;
+        return result;
+    }
+    if(s.front() != '$' || s.back() != '*'){
+        result.valid = false;
+        return result;
+    }
+    std::string clean_string = "";
+    for(int i=1;i<s.size()-1;i++){
+        clean_string += s[i];
+    }
+    
+}
